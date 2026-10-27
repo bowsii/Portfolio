@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: #0E0D0C;
+}
+
+body {
+  background: #0E0D0C;
+  font-family: 'Kanit', sans-serif;
+  overflow-x: hidden;
+  color: #F4EFEA;
+}
+
+#root {
+  background: #0E0D0C;
+  min-height: 100vh;
+}
+
+/* Warm, natural metallic heading gradient matching Bowsick's photo */
+.hero-heading {
+  background: linear-gradient(180deg, #FFFFFF 15%, #EADBCC 60%, #C99B6D 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Muted warm heading gradient */
+.subtle-heading {
+  background: linear-gradient(180deg, #F4EFEA 0%, #B8ADA0 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Smooth scrolling for anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom warm scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0E0D0C;
+}
+::-webkit-scrollbar-thumb {
+  background: #2C2621;
+  border-radius: 9999px;
+  border: 1px solid rgba(201, 155, 109, 0.15);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C99B6D;
+}
